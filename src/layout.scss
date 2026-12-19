@@ -1,0 +1,9 @@
+@use "./tokens" as t;
+
+:root {
+  --topbar-height: #{t.$topbar-height};
+  --sidebar-width: #{t.$sidebar-width};
+  --tabs-bar-height: #{t.$tabs-bar-height};
+  --main-padding: #{t.$main-padding};
+  --gap-module: #{t.$gap-module};
+}

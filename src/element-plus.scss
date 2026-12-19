@@ -1,0 +1,34 @@
+@use "./tokens" as t;
+
+:root {
+  --el-color-primary: var(--primary-color);
+  --el-color-primary-light-3: #{t.$primary-light-3};
+  --el-color-primary-light-5: #{t.$primary-light-5};
+  --el-color-primary-light-7: #{t.$primary-light-7};
+  --el-color-primary-light-8: #{t.$primary-light-8};
+  --el-color-primary-light-9: #{t.$primary-light-9};
+  --el-color-primary-dark-2: #{t.$primary-dark-2};
+
+  --el-color-success: var(--success-color);
+  --el-color-warning: var(--warning-color);
+  --el-color-danger: var(--danger-color);
+  --el-color-error: var(--danger-color);
+  --el-color-info: var(--info-color);
+
+  --el-text-color-primary: var(--text-primary);
+  --el-text-color-regular: var(--text-regular);
+  --el-text-color-secondary: var(--text-secondary);
+  --el-text-color-placeholder: var(--text-placeholder);
+
+  --el-border-color: var(--border-color);
+  --el-border-color-light: var(--border-color-light);
+  --el-border-color-lighter: var(--border-color-light);
+  --el-bg-color: var(--surface-color);
+  --el-bg-color-page: var(--bg-gray);
+
+  --el-font-family: var(--font-family);
+  --el-font-size-base: var(--font-size-base);
+  --el-border-radius-base: var(--border-radius-sm);
+  --el-card-border-radius: var(--border-radius-base);
+  --el-box-shadow-light: var(--shadow-base);
+}

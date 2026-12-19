@@ -1,0 +1,30 @@
+{
+  "name": "@happy5333/suite-theme",
+  "version": "0.1.0",
+  "description": "L1、L2、BPC 共用的视觉设计变量与 Element Plus 主题映射",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": "./src/index.scss",
+    "./tokens": "./src/_tokens.scss",
+    "./variables": "./src/variables.scss",
+    "./layout": "./src/layout.scss",
+    "./element-plus": "./src/element-plus.scss",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src"
+  ],
+  "sideEffects": true,
+  "scripts": {
+    "build": "sass --no-source-map --style=expanded src/index.scss dist/theme.css",
+    "test": "node --test tests/theme.test.js"
+  },
+  "devDependencies": {
+    "sass": "^1.109.0"
+  }
+}

@@ -1,0 +1,40 @@
+@use "./tokens" as t;
+
+:root {
+  --primary-color: #{t.$primary-color};
+  --primary-light: #{t.$primary-light};
+  --secondary-color: #{t.$secondary-color};
+  --bg-gray: #{t.$bg-gray};
+  --surface-color: #{t.$surface-color};
+  --success-color: #{t.$success-color};
+  --warning-color: #{t.$warning-color};
+  --danger-color: #{t.$danger-color};
+  --info-color: #{t.$info-color};
+
+  --text-primary: #{t.$text-primary};
+  --text-regular: #{t.$text-regular};
+  --text-secondary: #{t.$text-secondary};
+  --text-placeholder: #{t.$text-placeholder};
+  --border-color: #{t.$border-color};
+  --border-color-light: #{t.$border-color-light};
+
+  --font-family: #{t.$font-family};
+  --font-size-xs: #{t.$font-size-xs};
+  --font-size-sm: #{t.$font-size-sm};
+  --font-size-base: #{t.$font-size-base};
+  --font-size-lg: #{t.$font-size-lg};
+  --font-size-xl: #{t.$font-size-xl};
+
+  --spacing-xs: #{t.$spacing-xs};
+  --spacing-sm: #{t.$spacing-sm};
+  --spacing-md: #{t.$spacing-md};
+  --spacing-lg: #{t.$spacing-lg};
+  --border-radius-base: #{t.$border-radius-base};
+  --border-radius-sm: #{t.$border-radius-sm};
+  --shadow-base: #{t.$shadow-base};
+  --shadow-hover: #{t.$shadow-hover};
+
+  --login-card-width: #{t.$login-card-width};
+  --login-card-radius: #{t.$login-card-radius};
+  --login-card-shadow: #{t.$login-card-shadow};
+}

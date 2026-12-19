@@ -1,0 +1,54 @@
+// 品牌与语义色，基准值与 BPC 现有主题一致。
+$primary-color: #1f3a5f;
+$primary-light: #2e5282;
+$primary-light-3: #62758f;
+$primary-light-5: #8f9daf;
+$primary-light-7: #bcc3cf;
+$primary-light-8: #d2d7df;
+$primary-light-9: #e9ebef;
+$primary-dark-2: #192e4c;
+$secondary-color: #e67e22;
+$bg-gray: #f4f6fa;
+$surface-color: #ffffff;
+$success-color: #67c23a;
+$warning-color: #e67e22;
+$danger-color: #f56c6c;
+$info-color: #909399;
+
+// 文字与边框。
+$text-primary: #303133;
+$text-regular: #606266;
+$text-secondary: #909399;
+$text-placeholder: #c0c4cc;
+$border-color: #ebeef5;
+$border-color-light: #f2f6fc;
+
+// 字体。
+$font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+$font-size-xs: 12px;
+$font-size-sm: 13px;
+$font-size-base: 14px;
+$font-size-lg: 16px;
+$font-size-xl: 24px;
+
+// 间距、圆角与阴影。
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$border-radius-base: 8px;
+$border-radius-sm: 4px;
+$shadow-base: 0 1px 4px rgba(0, 0, 0, 0.06);
+$shadow-hover: 0 4px 16px rgba(0, 0, 0, 0.1);
+
+// 后台布局。
+$topbar-height: 56px;
+$sidebar-width: 200px;
+$tabs-bar-height: 40px;
+$main-padding: 16px;
+$gap-module: 16px;
+
+// 登录页。
+$login-card-width: 400px;
+$login-card-radius: 12px;
+$login-card-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
